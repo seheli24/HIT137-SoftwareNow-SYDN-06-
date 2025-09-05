@@ -1,0 +1,2 @@
+Most Stable: DARWIN-AIRPORT, HORN-ISLAND: StdDev 1.22°C
+Most Variable: WAGGA-WAGGA-AMO: StdDev 6.89°C
